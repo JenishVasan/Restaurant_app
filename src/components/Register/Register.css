@@ -1,0 +1,47 @@
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.file-upload-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.file-upload-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--slate-600);
+  margin-left: 4px;
+}
+
+.file-upload-group input[type="file"] {
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.4);
+  color: var(--slate-700);
+}
+
+.file-upload-group input[type="file"]::file-selector-button {
+  background: var(--slate-800);
+  color: var(--white);
+  border: none;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  margin-right: 12px;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.file-upload-group input[type="file"]::file-selector-button:hover {
+  background: var(--slate-900);
+}
+
+@media (max-width: 600px) {
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
